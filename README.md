@@ -1,42 +1,50 @@
-# V druhé domácí úloze na Vás čekají následující čtyři příklady:
+# Assignment
+## Introduction
+In the second homework assignment, the following four tasks await you:
 ```bash
-- `hashtable` - tabulka s rozptýlenými položkami (3b),
-- `btree/rec` - generický binární vyhledávací strom a operace nad ním implementované rekurzivně (3b)
-- `btree/iter` - generický binární vyhledávací strom a operace nad ním implementované iterativně (3b)
-- `btree/exa` - **triviální** použití binárního vyhledávacího stromu (1b)
+- `hashtable` - hash table (3pts),
+- `btree/rec` - generic binary search tree and operations on it implemented recursively (3pts)
+- `btree/iter` - generic binary search tree and operations on it implemented iteratively (3pts)
+- `btree/exa` - **trivial** use of a binary search tree (1pt)
 ```
-## Vaší úlohou je doplnit těla funkcí v:
+## Your task is to complete the function bodies in:
 ```bash
 - `hashtable/hashtable.c`
 - `btree/rec/btree.c`
 - `btree/iter/btree.c`
 - `btree/exa/exa.c`
 ```
-## Odevzdat prostřednictvím STUDISu s **následovným pojmenováním**:
+## Submit via STUDIS with the **following naming**:
 ```bash
-- `hashtable/hashtable.c` jako `hashtable.c`,
-- `btree/rec/btree.c` jako `btree-rec.c`,
-- `btree/iter/btree.c` jako `btree-iter.c`,
-- `btree/exa/exa.c` jako `btree-exa.c`,
+- `hashtable/hashtable.c` as `hashtable.c`,
+- `btree/rec/btree.c` as `btree-rec.c`,
+- `btree/iter/btree.c` as `btree-iter.c`,
+- `btree/exa/exa.c` as `btree-exa.c`,
 ```
 ## Other files, your own functions
-Neodovzdávať iné súbory a neupravovať předpisy funkcí.
-Pomocné funkce by něměly být potřeba, pokud nejsou explicitně zmíněny. 
-Pokud v exa.c budete používat pomocné funkce, důrazně doporučuji zajistit unikátnost identifikátorů, například prefixem _.
+Do not submit other files and do not modify function signatures.
+Helper functions should not be necessary unless explicitly mentioned.
+If you use helper functions in exa.c, I strongly recommend ensuring uniqueness of identifiers, for example with the prefix _.
 
 ## Testing
-Priložená je testovací aplikace, (`make test`, `make clean`).
-Poskytnuté testy nepokrývají vše a je doporučeno **napsat si vlastní testy**.
+A test application is attached, (`make test`, `make clean`).
+The provided tests do not cover everything and it is recommended to **write your own tests**.
 
-* Řešení musí být přeložitelné a spustitelné na serveru eva.fit.vutbr.cz.
-* Nedodržení zadání (zásahy do kostry, přejmenovaní souborů, nezachování adresářové struktury apod.) $${\color{red}\text{(body = 0)}}$$
-* Nepřeložitelné řešení či řešení, které se po spuštění zacyklí — časově limitované testy.  $${\color{red}\text{(body = 0)}}$$
-* Vhodné komentáře a správné uvolnění paměti $${\color{red}\text{(else body--)}}$$
+* The solution must be compilable and runnable on the server `eva.fit.vutbr.cz`.
+* Failure to comply with the assignment (modifications to the skeleton, renaming files, failure to preserve the directory structure, etc.) will result in 0 points.
+* An uncompilable solution or a solution that enters an infinite loop after execution will result in 0 points.
+* Appropriate comments and proper memory deallocation.
 
-!!! Soubor exa.c musí být přeložitelný i pokud není vypracovaný (= bude překládán a testován s odevzdanými implementacemi btree).
+The file exa.c must be compilable even if it is not complete (= it will be compiled and tested with the submitted btree implementations).
 
-## xplagi00
-* Své řešení nikde volně nepublikujte! $$\color{red}\text{V případě plagiátorství nebo nelegální spolupráce budou odpovědné osoby uvrženy do jámy lvové.}$$
+# Evaluation 
+- 10/?pts
 
-# Výsledné hodnotenie 
-- 10/?b
+## License
+Any files not created by Jaroslav Mervart are governed by their own licenses and must be used accordingly.
+
+This project is licensed under the GNU General Public License v3.0 or later.
+
+See the [LICENSE](LICENSE) file for details.
+
+Copyright (C) 2026 Jaroslav Mervart

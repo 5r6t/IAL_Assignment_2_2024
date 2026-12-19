@@ -1,4 +1,4 @@
-# Assignment
+# Second Assignment for Algorithms Class
 ## Introduction
 In the second homework assignment, the following four tasks await you:
 ```bash
@@ -38,7 +38,7 @@ The provided tests do not cover everything and it is recommended to **write your
 The file exa.c must be compilable even if it is not complete (= it will be compiled and tested with the submitted btree implementations).
 
 # Evaluation 
-- 10/?pts
+- 10/10?pts
 
 ## License
 Any files not created by Jaroslav Mervart are governed by their own licenses and must be used accordingly.
